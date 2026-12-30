@@ -154,9 +154,9 @@ summary b{transition:transform .4s var(--ease)}
       <div class="reveal"><h3 class="font-serif text-xl md:text-2xl">Mengikuti tren</h3><p class="mt-1 text-sm text-ink/75">Warna, bahan, dan model yang sesuai gaya Muslimah masa kini.</p></div>
     </div>
     <div class="mt-8 pt-6 border-t border-ink/15 grid grid-flow-col auto-cols-fr gap-4 text-center">
-      <div><p class="font-serif text-2xl sm:text-3xl" data-count="1878">0</p><p class="text-xs sm:text-sm text-ink/70 mt-1">produk terjual</p></div>
-      <div id="statTypes" hidden><p class="font-serif text-2xl sm:text-3xl" id="statTypesN" data-count="0">0</p><p class="text-xs sm:text-sm text-ink/70 mt-1">jenis produk</p></div>
-      <div><p class="font-serif text-2xl sm:text-3xl">2025</p><p class="text-xs sm:text-sm text-ink/70 mt-1">mulai berdiri</p></div>
+      <div><p class="font-serif text-4xl sm:text-4xl" data-count="1878">0</p><p class="text-xs sm:text-sm text-ink/70 mt-1">produk terjual</p></div>
+      <div id="statTypes" hidden><p class="font-serif text-4xl sm:text-4xl" id="statTypesN" data-count="0">0</p><p class="text-xs sm:text-sm text-ink/70 mt-1">jenis produk</p></div>
+      <div><p class="font-serif text-4xl sm:text-4xl">2025</p><p class="text-xs sm:text-sm text-ink/70 mt-1">mulai berdiri</p></div>
     </div>
   </div>
 </section>
@@ -192,17 +192,6 @@ summary b{transition:transform .4s var(--ease)}
       <div class="flex gap-2"><button id="prev" class="h-11 w-11 rounded-full border border-ink hover:bg-ink hover:text-cream transition-colors" aria-label="Sebelumnya">←</button><button id="next" class="h-11 w-11 rounded-full border border-ink hover:bg-ink hover:text-cream transition-colors" aria-label="Berikutnya">→</button></div>
     </div>
     <div id="testi" class="nosb mt-10 flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth"></div>
-    <p class="mt-4 text-xs text-ink/50">Testimoni di atas masih contoh (dummy), ganti dengan ulasan asli sebelum website online.</p>
-  </div>
-</section>
-
-<!-- KOMUNITAS -->
-<section class="py-16 md:py-24 bg-paper">
-  <div class="mx-auto max-w-6xl px-5">
-    <div class="reveal flex flex-wrap items-end justify-between gap-4">
-      <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl">Join our story.</h2>
-    </div>
-    <div id="community" class="mt-10 grid grid-cols-3 md:grid-cols-5 gap-2 sm:gap-3"></div>
   </div>
 </section>
 
@@ -259,7 +248,7 @@ const CONFIG = {
   wa: '6285892052182',                                  // cadangan bila nomor di Pengaturan admin belum terbaca
   ig: 'https://instagram.com/Hijabii_official',
   tiktok: 'https://www.tiktok.com/@Hijabi_official',    // ejaan sesuai form, cek lagi
-  communityCount: 5,                                    // foto: komunitas-01 sampai komunitas-05
+
   // TESTIMONI DUMMY, ganti dengan ulasan asli
   testimonials: [
     { t: 'Bahannya adem banget dan jatuhnya cantik. Cocok dipakai ke kampus seharian.', n: 'Aulia', c: 'Jakarta' },
@@ -322,8 +311,6 @@ $('#testi').innerHTML = C.testimonials.map(t => `
     <blockquote class="mt-4 font-serif text-xl sm:text-2xl leading-snug">“${esc(t.t)}”</blockquote>
     <figcaption class="mt-5 text-sm text-ink/60">${esc(t.n)}, ${esc(t.c)}</figcaption>
   </figure>`).join('');
-$('#community').innerHTML = Array.from({ length: C.communityCount }, (_, i) =>
-  `<div class="ph relative aspect-square reveal" data-img="komunitas-0${i + 1}"></div>`).join('');
 
 /* ---------- Link WhatsApp / sosial ---------- */
 function setWa() { $$('[data-wa]').forEach(a => { a.href = wa('Halo Hijabii, saya mau order.'); a.target = '_blank'; a.rel = 'noopener'; }); }
