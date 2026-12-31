@@ -19,7 +19,7 @@ a.btn{text-decoration:none}
 .tk-btn-light{background:var(--cream);color:var(--ink)}.tk-btn-light:hover:not(:disabled){background:var(--sand)}
 
 /* ========== Header ========== */
-.tk-header{position:sticky;top:0;z-index:60;background:rgba(246,240,231,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(43,33,28,.08)}
+.tk-header{position:sticky;top:0;z-index:60;padding-top:calc(var(--safe-area-inset-top,env(safe-area-inset-top,0px)) + 12px);background:rgba(246,240,231,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(43,33,28,.08)}
 .tk-strip{background:var(--ink);color:var(--cream);font-size:13px;padding:8px 16px;text-align:center}
 .tk-strip a{color:var(--cream);text-underline-offset:3px}
 .tk-bar{display:flex;align-items:center;gap:8px;min-height:60px}
