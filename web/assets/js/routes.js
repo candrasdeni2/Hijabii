@@ -7,10 +7,10 @@ export const ROUTES = {
   login:          `${BASE}/auth/login.html`,
   forgotPassword: `${BASE}/auth/lupa-password.html`,
   changePassword: `${BASE}/auth/ganti-password.html`,
-  home: {
-    customer:    `${BASE}/toko/`,
-    admin:       `${BASE}/admin/`,
-    super_admin: `${BASE}/superadmin/`,
+   home: {
+    customer:    `${BASE}/toko/index.html`,
+    admin:       `${BASE}/admin/index.html`,
+    super_admin: `${BASE}/superadmin/index.html`,
   },
 };
 
