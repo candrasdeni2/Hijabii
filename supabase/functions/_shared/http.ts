@@ -6,7 +6,7 @@ export const isUuid = (v: unknown): v is string => typeof v === 'string' && UUID
 function corsHeaders(req: Request) {
   const origin = req.headers.get('Origin') ?? '';
   const site = Deno.env.get('SITE_URL') ?? '';
-  const ok = origin === site || /^http:\/\/localhost(:\d+)?$/.test(origin);
+  const ok = origin === site || /^https?:\/\/localhost(:\d+)?$/.test(origin);
   return {
     'Access-Control-Allow-Origin': ok ? origin : site,
     'Access-Control-Allow-Headers': 'authorization, content-type, apikey, x-client-info',
