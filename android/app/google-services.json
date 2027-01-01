@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "599687228837",
+    "project_id": "hijabii",
+    "storage_bucket": "hijabii.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599687228837:android:c7f23761be8afd05db0c4c",
+        "android_client_info": {
+          "package_name": "com.hijabii.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQc7FtCXJ5N509LJr0zDSxdfzzqHXX59A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
