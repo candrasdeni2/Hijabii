@@ -247,6 +247,7 @@ summary b{transition:transform .4s var(--ease)}
 /* Data produk, warna, lookbook, dan FAQ diambil dari Supabase (diisi lewat panel admin). Sisanya (teks, testimoni contoh, sosial) ada di CONFIG. */
 import { supabase, imageUrl } from './assets/js/supabase.js';
 import { ROUTES } from './assets/js/routes.js';
+import { initPush } from './assets/js/push-native.js';
 
 const CONFIG = {
   wa: '6285892052182',                                  // cadangan bila nomor di Pengaturan admin belum terbaca
@@ -524,6 +525,7 @@ async function loadData() {
   syncMenu();
 }
 loadData();
+initPush().catch(console.error);
 </script>
 </body>
 </html>

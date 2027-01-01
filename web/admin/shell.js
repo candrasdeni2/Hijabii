@@ -10,6 +10,7 @@ import { openModal, esc } from "./ad-ui.js";
 import { mountSearch } from "./ad-search.js";
 import { mountNotifications, mountOrdersBadge } from "./ad-notif.js";
 import { mountPush, unregisterDevice } from "../assets/js/push.js";
+import { initPush } from "../assets/js/push-native.js";
 
 const BASE = new URL("./", import.meta.url);
 const PAGES = {
@@ -181,6 +182,7 @@ async function mountPartials() {
   }
   $("boot").hidden = true;
   $("app").hidden = false;
+  initPush().catch((e) => console.error(e));
   
 
   supabase.auth.onAuthStateChange((evt) => {

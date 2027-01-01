@@ -175,6 +175,7 @@ async function render() {
   paintShell();
   if (isCustomer()) {
     refreshCartCount();
+    import("../assets/js/push-native.js").then((m) => m.initPush()).catch((e) => console.error(e));
     // Lonceng realtime + push (langganan push diselaraskan otomatis di sini bila izin sudah ada). Gagal dimuat tidak boleh merusak toko.
     import("./bell.js")
       .then(({ mountBell }) => teardown.push(mountBell({ host: document.getElementById("tkBell"), supabase, profile: me.profile })))

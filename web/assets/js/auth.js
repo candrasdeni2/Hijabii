@@ -1,5 +1,6 @@
 import { supabase } from './supabase.js';
 import { ROUTES, roleHome } from './routes.js';
+import { removePushToken } from './push-native.js';
 
 const PROFILE_COLS = 'id, full_name, email, role, is_active, must_change_password, password_reset_notice_at';
 
@@ -15,7 +16,10 @@ export async function getProfile() {
   return data;
 }
 export const signIn  = (email, password) => supabase.auth.signInWithPassword({ email, password });
-export const signOut = () => supabase.auth.signOut();
+export const signOut = async () => {
+  try { await removePushToken(); } catch (e) { console.error(e); }
+  return supabase.auth.signOut();
+};
 
 /**
  * Penjaga halaman. Urutan pemeriksaan (rulesapp.md bagian 13-14):

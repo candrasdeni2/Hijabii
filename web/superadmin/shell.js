@@ -3,6 +3,7 @@ import { requireAuth, signOut } from "../assets/js/auth.js";
 import { supabase } from "../assets/js/supabase.js";
 import { ROUTES } from "../assets/js/routes.js";
 import { toast } from "../assets/js/ui.js";
+import { initPush } from "../assets/js/push-native.js";
 
 const BASE = new URL("./", import.meta.url);
 const PAGES = { dashboard: "Dashboard", admin: "Kelola Admin", user: "Kelola User", log: "Log Aktivitas" };
@@ -95,6 +96,7 @@ async function mountPartials() {
   }
   $("boot").hidden = true;
   $("app").hidden = false;
+  initPush().catch((e) => console.error(e));
 
   supabase.auth.onAuthStateChange((evt) => {
     if (evt === "SIGNED_OUT") location.replace(ROUTES.login);
